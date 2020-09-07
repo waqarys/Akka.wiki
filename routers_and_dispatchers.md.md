@@ -1,6 +1,6 @@
 # 9 Routers and Dispatchers
 
-![Message Processing](@attachment/Clipboard_2020-09-06-13-52-26.png)
+![Message Processing](images/message_processing.png)
 - An Actor processes (at most) one message at a time
 - If you want to scale up, you have to use multiple Actors in parallel
 
@@ -8,7 +8,7 @@
 - Concurrent Definition : order in which tasks get executed is not defined
   - Concurrency introduces non determinism
   - Concurrent tasks may or may not get executed in parallel
-- Concurrent programing is primarily concerned with the complexity that arises due to non-deterinistic control flow
+- Concurrent programming is primarily concerned with the complexity that arises due to non-deterministic control flow
 - Parallel programming aims at improving throughput and making control flow deterministic
 
 ## Routers
@@ -28,13 +28,13 @@
   - **Attention**: The implementation must be thread-safe!
 
 ### Pool Router
-![Pool Router](@attachment/Clipboard_2020-09-06-14-44-09.png)
+![Pool Router](images/pool_router.png)
 - Pool Routers are a form of routers built into Akka.
 - The router creates and supervises a number of routees according to configuration.
 - The Router sends messages to the routees according to the configured routing logic.
 
 ### Group Router
-![Group Router](@attachment/Clipboard_2020-09-06-15-21-54.png)
+![Group Router](images/group_router.png)
 - Group Routers are another form of routers built into Akka.
 - The Router is configured to route to existing actors (routees).
 - Routees are supervised by their parents, not the Router.
@@ -76,7 +76,7 @@ context.actorOf(
   - Other _RouterConfigs_ use a mix of programmatic and external configuration
 - Or use _props_ method of a _Pool_ or _Group_ configuration
 
-![Router Configuration](@attachment/Clipboard_2020-09-06-15-59-02.png)
+![Router Configuration](images/router_configuration.png)
 
 #### Router Configuration Example
 ```
