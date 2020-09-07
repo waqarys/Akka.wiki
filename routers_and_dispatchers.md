@@ -1,7 +1,6 @@
 # 9 Routers and Dispatchers
 
 ![Message Processing](images/message_processing.png)
-[[/images/message_processing.png|ALT TEXT]]
 - An Actor processes (at most) one message at a time
 - If you want to scale up, you have to use multiple Actors in parallel
 
