@@ -1,6 +1,8 @@
 Welcome to the Akka wiki!
 
-* [Fault Tolerance](fault_tolerance.md)
-* [Routers and Dispatchers](routers_and_dispatchers.md)
-* [Modifying Actor Behavior](actor_behavior.md)
-* [Ask Pattern](ask_pattern.md)
+* [1 Akka](akka)
+* [2 Creating an Actor](actor)
+* [8 Fault Tolerance](fault_tolerance.md)
+* [9 Routers and Dispatchers](routers_and_dispatchers.md)
+* [10 Modifying Actor Behavior](actor_behavior.md)
+* [11 Ask Pattern](ask_pattern.md)
