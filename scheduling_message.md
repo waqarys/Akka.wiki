@@ -34,7 +34,7 @@ class Guest extends Actor with ActorLogging with Timers {
   )
 }
 ```
-- Mix in `akka.actor.Timers` traitimert which will give you access to the `timers` field
+- Mix in `akka.actor.Timers` timer trait which will give you access to the `timers` field
 - Use methods `timers.startSingle` or `timers.startPeriodicTimer` to schedule events
 - Name the timer by passing a key(type Any) as the first argument
 - Cancel a timer by calling `timers.cancel(key)` 
