@@ -61,7 +61,7 @@ case Terminated(other) => //Do Something
 - Each actor has a name which is unique amongst its siblings
 - Therefore each actor can be identified by a unique sequence of names
 
-##Actor Path
+## Actor Path
 - to obtain an ActorPath call path on ActorRef
 - to get an actor's name call name on ActorPath
 ```scala
